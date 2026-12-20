@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的五条室友贱狗_宿舍养狗日常_五只室友狗趣事</title>
+<meta name="description" content="五条室友贱狗是五个合租室友各自领养的五只狗，这里记录它们的性格、日常趣事、养护经验与宿舍养狗相处之道，分享五只室友狗真实又欢乐的宿舍生活。">
+<meta name="keywords" content="我的五条室友贱狗,宿舍养狗,五只室友狗,合租养狗,五条贱狗日常">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-d:#1f4d41;
+  --brand-l:#e8f2ee;
+  --accent:#e0763a;
+  --accent-l:#fdeee3;
+  --ink:#1d2b28;
+  --ink-2:#4a5c58;
+  --line:#d7e2df;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,77,65,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* 顶部 */
+.topbar{background:var(--brand-d);color:#dcece7;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-d);letter-spacing:.5px}
+.logo .dot{width:1.7rem;height:1.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem}
+.logo:hover{text-decoration:none}
+#navToggle{display:none;background:var(--brand-l);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-d);cursor:pointer}
+#menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+#menu a{display:block;padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s}
+#menu a:hover{background:var(--brand-l);color:var(--brand-d);text-decoration:none}
+#menu a.active{background:var(--brand);color:#fff}
+
+/* 主视觉 */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(224,118,58,.16),transparent 45%),
+    radial-gradient(circle at 88% 82%,rgba(47,111,94,.22),transparent 50%),
+    var(--brand-l);
+  padding:clamp(2.4rem,6vw,4.4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-d);padding:.28rem .85rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,111,94,.25)}
+.btn-primary:hover{background:var(--brand-d);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-d);border-color:var(--line)}
+.btn-ghost:hover{background:var(--accent-l);border-color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.hero-fig{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-d)}
+.hero-stats span{font-size:.84rem;color:var(--ink-2)}
+
+/* 通用 section */
+section.block{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:1px}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 狗卡片网格 */
+.dogs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.dog{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.dog:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.dog .ph{aspect-ratio:4/3;overflow:hidden;background:var(--brand-l)}
+.dog .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.dog:hover .ph img{transform:scale(1.07)}
+.dog-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.dog-body h3{margin:0;display:flex;align-items:center;gap:.5rem}
+.dog-body h3 em{font-style:normal;font-size:.72rem;background:var(--accent-l);color:#a9491c;padding:.12rem .5rem;border-radius:999px}
+.dog-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.dog-meta{font-size:.8rem;color:#7b8d89;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+#searchInput{
+  flex:1 1 220px;min-width:180px;padding:.55rem .95rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+#searchInput:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-l)}
+.empty{color:var(--ink-2);font-size:.94rem;padding:1rem 0;display:none}
+
+/* 日常时间线/故事 */
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.story{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:0 2px 10px rgba(31,77,65,.04)}
+.story .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.story h3{margin:.4rem 0 .5rem}
+.story p{font-size:.94rem;color:var(--ink-2);margin:0 0 .9rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.36rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);font-size:.83rem;
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-d);background:var(--brand-l)}
+.mini.liked{background:var(--accent-l);border-color:var(--accent);color:#a9491c}
+.mini.saved{background:var(--brand-l);border-color:var(--brand);color:var(--brand-d)}
+.mini svg{width:.95em;height:.95em;fill:currentColor}
+
+/* 经验列表 */
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.guide-item{background:linear-gradient(180deg,#fff,var(--brand-l));border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.guide-item .num{font-size:1.8rem;font-weight:800;color:var(--brand);line-height:1;margin-bottom:.5rem;opacity:.55}
+.guide-item h3{margin:0 0 .45rem}
+.guide-item p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{max-width:800px;margin-inline:auto;display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-l)}
+.faq-q .ico{color:var(--brand);font-weight:700;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* 投稿/CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-d),var(--brand));
+  color:#eaf4f1;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#cfe4de;margin:0;max-width:38em}
+
+/* 页脚 */
+footer.site{background:#162b26;color:#b6c9c4;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#b6c9c4;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.foot-bottom{border-top:1px solid #2b453e;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮层与提示 */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,77,65,.3);opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-d)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  #navToggle{display:block}
+  #menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    align-items:stretch;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  #menu.open{display:flex}
+  #menu a{border-radius:10px}
+  .hero-stats{gap:1.1rem}
+  .cta{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我的五条室友贱狗",
+  "url":"https://www.wutiaoshibian.com/",
+  "description":"记录五个合租室友领养的五只狗狗的性格、日常趣事与宿舍养狗经验，分享五条室友贱狗的真实生活。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wutiaoshibian.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>五只狗 · 五个室友 · 一间宿舍的日常</span>
+    <span>更新至 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#hero"><span class="dot">狗</span>我的五条室友贱狗</a>
+    <button id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <ul id="menu">
+      <li><a href="#hero" class="active">首页</a></li>
+      <li><a href="#dogs">五条成员</a></li>
+      <li><a href="#stories">日常记事</a></li>
+      <li><a href="#guide">养狗经</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">合租养狗 · 真实记录</span>
+      <h1>我的五条室友贱狗</h1>
+      <p class="lead">这不是五只普通狗。它们分别属于一间五居合租屋里的五个室友，一只爱抢拖鞋，一只守着饭盆，一只见人就翻肚皮，一只天亮就按时嚎叫，还有一只把自己当猫。我们叫它们「室友贱狗」——贱在机灵，贱在黏人，也贱在面对零食时毫无原则的忠诚。</p>
+      <p class="lead">这里记录五条室友贱狗的日常趣事、性格档案、宿舍养狗的相处规矩，以及五个人在合租生活里学到的全套养狗经验。它们不完美，但足够真实。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#dogs">认识五条贱狗</a>
+        <a class="btn btn-ghost" href="#stories">看看今天的趣事</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>5</b><span>五只室友狗</span></div>
+        <div><b>5</b><span>位合租主人</span></div>
+        <div><b>3年</b><span>同住时光</span></div>
+        <div><b>1200+</b><span>条日常记录</span></div>
+      </div>
+    </div>
+    <figure class="hero-fig">
+      <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=70" alt="五条室友贱狗中的两只在客厅地板上一起趴着等待零食" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="dogs">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">MEMBERS</span>
+      <h2>认识这五条室友贱狗</h2>
+      <p>五个工作日、五副性格，谁和谁处得来、谁又总爱招惹谁，住在一起久了，连喂食顺序都排出了固定秩序。</p>
+    </div>
+    <div class="filters">
+      <input id="searchInput" type="search" placeholder="搜索名字或性格，如：柯基、黏人" aria-label="搜索五条室友贱狗">
+      <button class="chip on" data-filter="all">全部</button>
+      <button class="chip" data-filter="犬种">犬种</button>
+      <button class="chip" data-filter="性格">性格</button>
+      <button class="chip" data-filter="领头">领头</button>
+      <button class="chip" data-filter="贪吃">贪吃</button>
+    </div>
+    <div class="dogs" id="dogGrid">
+
+      <article class="dog" data-tag="领头 柴犬" data-key="柴犬 阿柴 领头 拖鞋 粘人 守门">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=700&q=70" alt="室友贱狗中的柴犬阿柴坐在宿舍门口盯着主人手里的拖鞋" loading="lazy"></div>
+        <div class="dog-body">
+          <h3>阿柴 <em>老大</em></h3>
+          <p>柴犬，三岁半。整间宿舍的秩序由它维持：谁抢饭盆它第一个冲过去，谁敲门它第一个站起来。它每天早晨七点准时把拖鞋叼到门口，然后一脸「我帮你起床」的表情等表扬。</p>
+          <div class="dog-meta">性格：警觉 · 记仇 · 极爱拖鞋</div>
+        </div>
+      </article>
+
+      <article class="dog" data-tag="贪吃 柯基" data-key="柯基 短腿 豆豆 贪吃 饭盆 零食">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=700&q=70" alt="柯基豆豆蹲在饭盆前等待投喂的室友贱狗日常画面" loading="lazy"></div>
+        <div class="dog-body">
+          <h3>豆豆 <em>饭盆守门员</em></h3>
+          <p>柯基，两岁。它记得五个饭盆各自的摆放位置，也记得每个人的开饭时间。厨房一响，它的小短腿能第一个到。因为抢过阿柴的零食，被对方凶了一整天。</p>
+          <div class="dog-meta">性格：贪吃 · 记食 · 短腿冲刺</div>
+        </div>
+      </article>
+
+      <article class="dog" data-tag="性格 金毛" data-key="金毛 大黄 翻肚皮 热情 见人 撒娇">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=70" alt="金毛大黄见人进门立刻翻肚皮撒娇的室友贱狗照片" loading="lazy"></div>
+        <div class="dog-body">
+          <h3>大黄 <em>自来熟</em></h3>
+          <p>金毛，四岁。见谁都翻肚皮，送快递的小哥都被它凉暖过。它从不记仇，被骂完三秒就摇尾巴，但会偷偷把脏袜子藏进沙发垫下，谁也没教过它。</p>
+          <div class="dog-meta">性格：热情 · 憨 · 会藏东西</div>
+        </div>
+      </article>
+
+      <article class="dog" data-tag="性格 哈士奇" data-key="哈士奇 闪电 嚎叫 拆家 阳台 天亮">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1605568427561-40dd23c2acea?auto=format&fit=crop&w=700&q=70" alt="哈士奇闪电在天亮时对着阳台嚎叫的室友贱狗场景" loading="lazy"></div>
+        <div class="dog-body">
+          <h3>闪电 <em>天亮的闹钟</em></h3>
+          <p>哈士奇，一岁半。天亮必嚎，风雨无阻，声音能叫醒整栋楼。它拆过两个纸箱和一个耳机线，也学会了在主任出门前偷偷蹲在门后装乖。</p>
+          <div class="dog-meta">性格：精力过剩 · 爱嚎 · 拆家</div>
+        </div>
+      </article>
+
+      <article class="dog" data-tag="性格 犬种 狸花猫型" data-key="中华田园犬 小灰 假猫 黏人 安静 注视">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=700&q=70" alt="中华田园犬小灰像猫一样蹲在窗台上安静注视镜头的室友贱狗" loading="lazy"></div>
+        <div class="dog-body">
+          <h3>小灰 <em>假猫</em></h3>
+          <p>中华田园犬，五岁。它坚持自己不是狗：爱蹲窗台，喜欢高处，叫名字不理，只在你坐下时慢慢靠过来。它从不叫，但会在楼下等每一个回来的人。</p>
+          <div class="dog-meta">性格：安静 · 傲娇 · 贴心</div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyTip">没有找到匹配的五条室友贱狗成员，换个关键词试试。</p>
+  </div>
+</section>
+
+<section class="block alt" id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">DIARY</span>
+      <h2>宿舍养狗的日常记事</h2>
+      <p>五条室友贱狗凑在一个屋檐下，每天都有新的小冲突和小和解。以下是近期值得记下来的几件事。</p>
+    </div>
+    <div class="stories">
+
+      <article class="story">
+        <span class="date">2026 · 11 · 28</span>
+        <h3>拖鞋失踪案的真相</h3>
+        <p>清点五条室友贱狗的活动范围后，我们在阳台花盆后面找到了六只拖鞋，其中三只只剩一只。嫌疑犯是阿柴，但真正动手的，是它和豆豆的联合行动：阿柴负责搬，豆豆负责叼到阳台。</p>
+        <div class="actions">
+          <button class="mini like" data-count="128"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 11c0 5.5-8 10-8 10z"/></svg><span>128</span> 点赞</button>
+          <button class="mini save"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>收藏</button>
+          <button class="mini share">分享</button>
+        </div>
+      </article>
+
+      <article class="story">
+        <span class="date">2026 · 11 · 19</span>
+        <h3>闪电的清晨六点半</h3>
+        <p>闪电把嚎叫时间提前了半小时，也因为它的执着，大家开始认真商量遛狗排班表。最后定下的规则是：谁前一天忘了遛，第二天六点半负责带它下楼跑满三圈。</p>
+        <div class="actions">
+          <button class="mini like" data-count="96"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 11c0 5.5-8 10-8 10z"/></svg><span>96</span> 点赞</button>
+          <button class="mini save"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>收藏</button>
+          <button class="mini share">分享</button>
+        </div>
+      </article>
+
+      <article class="story">
+        <span class="date">2026 · 11 · 07</span>
+        <h3>小灰的窗台领地</h3>
+        <p>小灰把西侧窗台认成了自己的地盘，每天下午三点准时上去晒太阳。大黄试图挤上去，被它用尾巴轻轻扫了下去。从此，那张窗台在宿舍里有了正式的名字：小灰的屋顶。</p>
+        <div class="actions">
+          <button class="mini like" data-count="74"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 11c0 5.5-8 10-8 10z"/></svg><span>74</span> 点赞</button>
+          <button class="mini save"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>收藏</button>
+          <button class="mini share">分享</button>
+        </div>
+      </article>
+
+      <article class="story">
+        <span class="date">2026 · 10 · 30</span>
+        <h3>第一次集体体检</h3>
+        <p>五条室友贱狗在同一天完成了年度体检。医生给阿柴的评语是「体型标准但情绪太紧张」，给豆豆的评语是「稍胖，建议少偷零食」，闪电被重点提醒要增加户外时间，小灰全程最配合。</p>
+        <div class="actions">
+          <button class="mini like" data-count="152"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-10a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 11c0 5.5-8 10-8 10z"/></svg><span>152</span> 点赞</button>
+          <button class="mini save"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>收藏</button>
+          <button class="mini share">分享</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="block" id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">JOURNAL</span>
+      <h2>五条室友贱狗教给我们的养狗经</h2>
+      <p>合租养狗和在自家养狗完全是两套逻辑：要协调时间，要划分责任，还要照顾狗和狗之间的关系。以下是我们踩过的坑。</p>
+    </div>
+    <div class="guide">
+      <div class="guide-item">
+        <div class="num">01</div>
+        <h3>先定规矩，再接狗</h3>
+        <p>五个人必须在接狗之前谈妥：谁负责遛、谁负责喂、谁负责带去打疫苗、公共区域能不能散养。规矩越清楚，之后五条室友贱狗的生活越顺畅。</p>
+      </div>
+      <div class="guide-item">
+        <div class="num">02</div>
+        <h3>饭盆要分区、进食要错峰</h3>
+        <p>豆豆研究证明，两个饭盆放在一米以内一定会引发抢食。现在五只狗各自在自己的区域进食，客厅的「公共零食时间」由室友轮流值班看管。</p>
+      </div>
+      <div class="guide-item">
+        <div class="num">03</div>
+        <h3>给每只狗保留独处空间</h3>
+        <p>阿柴需要安静角落，小灰需要高处，闪电需要能发泄精力的活动区。五条室友贱狗混养，最重要的是让每只狗都有一个「谁也进不来」的休息位。</p>
+      </div>
+      <div class="guide-item">
+        <div class="num">04</div>
+        <h3>遛狗排班要做到可执行</h3>
+        <p>不写在纸上就不算约定。我们把周一到周日的排班贴在冰箱上，谁临时有事就在群里换班。一年下来，闪电的清晨嚎叫少了，大家的睡眠也踏实了。</p>
+      </div>
+      <div class="guide-item">
+        <div class="num">05</div>
+        <h3>鞋子、电线、零食三件套</h3>
+        <p>入口处加一个矮鞋柜，电线全部走线槽，零食统一放进带锁的柜子。搞定这三样，五条室友贱狗的拆家概率能从「高」降到「偶尔」。</p>
+      </div>
+      <div class="guide-item">
+        <div class="num">06</div>
+        <h3>先看狗的性格，再谈相处</h3>
+        <p>阿柴管秩序，大黄做缓冲，小灰躲清静，豆豆爱凑热闹，闪电需要陪伴。轮流安排「玩伴组合」，让小体力和大体力的狗分时段活动，冲突自然少。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于五条室友贱狗的常见问答</h2>
+      <p>合租养狗前大家问得最多的几个问题，我们按亲身经历整理在这里。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">五条室友贱狗会不会互相打架？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>会，但频率不高。主要矛盾集中在食物和主人注意力上，比如豆豆想抢阿柴的零食。我们的做法是错峰进食、分开饭盆，并在冲突时先分开再安抚，不直接体罚。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">合租的房子养五只狗要多大面积？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>面积不是唯一标准，关键是动线和分区。我们准备了三块带围栏的休息区、独立进食区，以及每天固定两次户外遛狗。空间再大，不分区也容易出问题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">室友之间怎么分摊养狗费用？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>我们设了一个公共账户，每月每人固定存入一笔，用于粮、药、疫苗和公共用品；每只狗的个人开销由各自主人承担。账单每月公开一次，避免模糊。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">其中一位室友搬走，狗怎么办？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>每只狗在入住时都会写明主人和紧急接管人。约定好如果原主人离开，接管人有优先权，并由大家重新确认照料时间。这样五条室友贱狗不会因为人事变动失去生活节奏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">邻居投诉吵怎么办？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>闪电的嚎叫曾经引发一次投诉。我们主动上门说明情况，调整了它的喂食和遛狗时间，并给它加了睡前舔食玩具消耗精力。两三周后情况明显好转。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>你家也有让人又气又爱的贱狗吗？</h2>
+        <p>欢迎把你的室友贱狗故事、照片和养狗心得发给我们。我们会挑选合适的记录，更新到五条室友贱狗的日常记事里。</p>
+      </div>
+      <div>
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>我的五条室友贱狗</h3>
+        <p style="font-size:.9rem;line-height:1.9">一间五居合租屋里的五只狗，五段性格，五份责任。记录宿舍养狗的真实日常，分享五条室友贱狗的性格档案、养狗经验与相处规矩。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#dogs">五条成员</a></li>
+          <li><a href="#stories">日常记事</a></li>
+          <li><a href="#guide">养狗经</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>我的五条室友贱狗</li>
+          <li>宿舍养狗日常</li>
+          <li>合租养狗经验</li>
+          <li>五只室友狗趣事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我的五条室友贱狗 · 记录与五条室友贱狗同住的每一天</span>
+      <span>页面内容为合租养狗生活记录</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var menu=document.getElementById('menu');
+  navToggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      menu.classList.remove('open');
+      navToggle.textContent='☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 当前导航高亮
+  var links=Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur=sections[0];
+    sections.forEach(function(s){if(s && s.offsetTop<=y) cur=s;});
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur.id);
+    });
+    document.getElementById('backTop').classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+
+  // 搜索与标签筛选
+  var grid=document.getElementById('dogGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.dog'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var empty=document.getElementById('emptyTip');
+  var curFilter='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tag=c.dataset.tag||'';
+      var key=(c.dataset.key||'')+' '+c.textContent.toLowerCase();
+      var okTag=(curFilter==='all')||tag.indexOf(curFilter)>-1;
+      var okKw=!kw||key.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      ch.classList.add('on');
+      curFilter=ch.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  // 点赞与收藏
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(btn.classList.toggle('liked')){
+        span.textContent=n+1;
+        showToast('已点赞，感谢喜欢这条记事');
+      }else{
+        span.textContent=n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.innerHTML=(on?'★ 已收藏':'<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>收藏');
+      showToast(on?'已收藏到本地':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.mini.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title='我的五条室友贱狗 · 日常记事';
+      if(navigator.share){
+        navigator.share({title:title,url:location.href}).catch(function(){});
+      }else{
+        showToast('分享提示：复制地址栏链接发给朋友');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('复制失败，请手动复制地址栏');
+    }
+  });
+
+  // 回到顶部
+  document.getElementById('backTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+})();
+</script>
+</body>
+</html>
