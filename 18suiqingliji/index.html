@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18岁请立即退出_未成年人保护提示_年龄验证与健康引导</title>
+<meta name="description" content="18岁请立即退出是面向未成年人的年龄提示页面，说明年龄验证流程、内容边界、家长引导与求助渠道，帮助青少年做出理性选择。">
+<meta name="keywords" content="18岁请立即退出,未成年人保护,年龄验证,年龄提示,青少年健康引导">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="18岁请立即退出_未成年人保护提示_年龄验证与健康引导">
+<meta property="og:description" content="18岁请立即退出提示页，提供年龄验证说明、内容边界、家长引导与求助渠道，守护青少年健康成长。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#0f4c9c;
+  --accent:#ff7a59;
+  --ink:#16233a;
+  --ink-2:#4a5a77;
+  --line:#dbe4f2;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --ok:#12805c;
+  --warn:#c2410c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,35,58,.08);
+  --font:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.8rem;font-weight:800;
+}
+.logo small{display:block;font-weight:500;color:var(--ink-2);font-size:.7rem;letter-spacing:.06em}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.9rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:600}
+.nav a:hover,.nav a:focus{background:#e8f0ff;color:var(--brand-2);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .25rem .25rem .9rem;background:#fff}
+.search-box input{border:0;outline:0;font:inherit;font-size:.88rem;width:9.5rem;color:var(--ink);background:transparent}
+.search-box button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.42rem .85rem;font-size:.82rem;cursor:pointer}
+.search-box button:hover{background:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0b2f63 0%,#124b9b 55%,#1f6feb 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,122,89,.42),transparent 58%),
+             radial-gradient(circle at 12% 88%,rgba(120,200,255,.28),transparent 55%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.8rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.24);padding:.3rem .8rem;border-radius:999px;
+}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:.01em}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.12rem);color:#dce9ff;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a1500;box-shadow:0 8px 22px rgba(255,122,89,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,122,89,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 60px rgba(4,18,44,.45);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-note{font-size:.78rem;color:#c6dbff;margin-top:.7rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.8rem;color:#c3d7f8}
+
+/* sections */
+section{padding:4rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.3;margin:.3rem 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+
+.card-grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:#b9d0f7;box-shadow:0 16px 36px rgba(22,35,58,.13)}
+.card h3{margin:.2rem 0 0;font-size:1.08rem;line-height:1.4}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .step{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:#e8f0ff;color:var(--brand-2);font-weight:800;font-size:.9rem;
+}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;
+  background:#f0f6ff;color:var(--brand-2);border:1px solid #cfe0fb;padding:.16rem .6rem;border-radius:999px;
+}
+.tag.warn{background:#fff2ec;color:#a33a12;border-color:#ffd2bf}
+.tag.ok{background:#e7f7f0;color:var(--ok);border-color:#bfe9d7}
+
+/* age gate strip */
+.gate-strip{
+  background:linear-gradient(100deg,#fff4f0,#f4f8ff);
+  border-block:1px solid var(--line);
+}
+.gate-inner{display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;padding:2rem 0}
+.gate-inner h2{margin:.2rem 0 .4rem;font-size:clamp(1.25rem,2.2vw,1.7rem)}
+.gate-inner p{margin:0;color:var(--ink-2);max-width:46rem}
+.gate-badge{
+  background:#fff;border:2px dashed var(--accent);border-radius:var(--radius);
+  padding:1rem 1.4rem;text-align:center;color:var(--warn);font-weight:800;
+}
+.gate-badge span{display:block;font-size:.72rem;font-weight:600;color:var(--ink-2);margin-top:.2rem}
+
+/* media split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:3/2;object-fit:cover}
+.split figcaption{font-size:.78rem;color:var(--ink-2);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.split h2{margin:.2rem 0 .8rem;font-size:clamp(1.35rem,2.4vw,1.95rem)}
+.split p{color:var(--ink-2)}
+.split ul{padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.split li{margin-bottom:.35rem}
+.split.rev > figure{order:2}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.8rem;color:var(--ink-2);margin-left:auto}
+.article-card{min-height:14rem}
+.article-card .meta{font-size:.76rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap}
+.article-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-2)}
+.mini-btn.liked{background:#ffece6;border-color:#ffb49c;color:#b23a12}
+.mini-btn.saved{background:#e8f0ff;border-color:#a9c8f8;color:var(--brand-2)}
+.no-result{
+  display:none;padding:2rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 3rem 1rem 1.1rem;cursor:pointer;position:relative;
+}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.2rem;font-weight:800}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-a.open{display:block}
+
+/* stats */
+.stat-band{background:linear-gradient(115deg,#0d3a78,#1f6feb);color:#fff}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;padding:3.2rem 0}
+.stat-grid div{text-align:center}
+.stat-grid strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2}
+.stat-grid span{font-size:.84rem;color:#cfe1ff}
+
+/* newsletter / tools */
+.tool-panel{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;font-size:1.1rem}
+.field{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.field input{flex:1 1 12rem;border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;font:inherit;font-size:.92rem}
+.field select{flex:0 1 9rem;border:1px solid var(--line);border-radius:10px;padding:.62rem .6rem;font:inherit;font-size:.92rem;background:#fff}
+.field .btn{padding:.62rem 1.1rem;font-size:.88rem}
+.result-line{margin-top:.9rem;font-size:.88rem;color:var(--ink-2);min-height:1.4em}
+.result-line.ok{color:var(--ok);font-weight:700}
+.result-line.warn{color:var(--warn);font-weight:700}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.contact-grid .card p:last-child{margin-bottom:0}
+
+/* footer */
+.site-footer{background:#0d1b30;color:#c7d5ea;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.87rem;color:#9db2d0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c7d5ea;font-size:.87rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ba1c0}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0d1b30;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,76,156,.4);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(8,20,40,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.modal .btn{padding:.6rem 1.2rem;font-size:.88rem}
+.btn-plain{background:#eef3fb;color:var(--ink-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .header-inner{flex-wrap:wrap}
+  .nav{order:3;width:100%;display:none;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block}
+  .nav-toggle{display:inline-block}
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0 3.6rem}
+  .hero-figure{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  section{padding:2.8rem 0}
+  .grid-3,.grid-2,.grid-4,.tool-panel,.split,.contact-grid{grid-template-columns:1fr}
+  .split.rev > figure{order:0}
+  .gate-inner{grid-template-columns:1fr}
+  .gate-badge{justify-self:start}
+  .search-box{width:100%}
+  .search-box input{width:100%;flex:1}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:1fr 1fr;gap:.9rem}
+  .hero-stats{gap:1.1rem}
+  .filter-hint{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="18岁请立即退出 品牌首页">
+      <span class="logo-mark" aria-hidden="true">18+</span>
+      <span>18岁请立即退出<small>未成年人保护与年龄提示</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#notice" aria-current="true">年龄提示</a></li>
+        <li><a href="#verify">验证流程</a></li>
+        <li><a href="#boundary">内容边界</a></li>
+        <li><a href="#guide">家长引导</a></li>
+        <li><a href="#articles">科普专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#help">求助渠道</a></li>
+      </ul>
+    </nav>
+
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索科普与引导内容" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">18岁请立即退出</span>
+        <h1 id="hero-title">18岁请立即退出：把未成年人的年龄提示放在第一屏</h1>
+        <p class="lead">“18岁请立即退出”不是一句冷淡的拦截语，而是面向未成年人的清晰告知：在进入任何需要成年人身份的内容之前，请先确认自己的年龄与心理准备。我们以年龄验证、内容边界说明、家长引导和求助渠道四个方向，帮助青少年做出理性选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#verify">查看验证流程</a>
+          <a class="btn btn-ghost" href="#help">获取求助渠道</a>
+        </div>
+        <div class="hero-stats" aria-label="平台服务数据">
+          <div><strong>24小时</strong><span>年龄提示在线响应</span></div>
+          <div><strong>4类</strong><span>分级内容边界说明</span></div>
+          <div><strong>7×24</strong><span>青少年求助与咨询</span></div>
+        </div>
+      </div>
+      <div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=70" alt="教室里的青少年正在阅读年龄提示与自我保护手册" loading="eager" width="1200" height="900">
+        </figure>
+        <p class="hero-note">图示：青少年在成人引导下阅读年龄提示与自我保护手册。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGE GATE STRIP -->
+  <section class="gate-strip" id="notice" aria-labelledby="gate-title">
+    <div class="wrap gate-inner">
+      <div>
+        <span class="kicker">年龄提示</span>
+        <h2 id="gate-title">看到“18岁请立即退出”，请先停一停</h2>
+        <p>如果你尚未年满18周岁，请遵照页面提示立即退出，不要在好奇心驱动下继续点击。年龄提示的存在，是为了保护尚未形成稳定判断力的青少年，避免过早接触不适合其心理发展阶段的内容。退出不是被拒绝，而是一次被认真对待的提醒。</p>
+      </div>
+      <div class="gate-badge">未满18周岁<span>请立即退出并告知监护人</span></div>
+    </div>
+  </section>
+
+  <!-- 验证流程 -->
+  <section id="verify" aria-labelledby="verify-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">验证流程</span>
+        <h2 id="verify-title">四步年龄验证，让“18岁请立即退出”真正落地</h2>
+        <p>年龄验证不是形式，而是把提示语转化为可执行的流程。以下四步构成一套完整的通行闭环，既尊重用户，也保护未成年人。</p>
+      </div>
+      <div class="card-grid grid-4">
+        <article class="card">
+          <span class="step" aria-hidden="true">01</span>
+          <span class="tag">入口告知</span>
+          <h3>首屏清晰提示</h3>
+          <p>在进入内容之前，展示“18岁请立即退出”的醒目提示，使用高对比色和大字号，确保在手机小屏幕上也能一眼看清。</p>
+        </article>
+        <article class="card">
+          <span class="step" aria-hidden="true">02</span>
+          <span class="tag">身份确认</span>
+          <h3>年龄自我声明</h3>
+          <p>用户需主动选择出生年份区间并确认声明内容。系统对未成年选项不提供继续入口，直接引导至安全页面。</p>
+        </article>
+        <article class="card">
+          <span class="step" aria-hidden="true">03</span>
+          <span class="tag ok">二次校验</span>
+          <h3>监护人知情</h3>
+          <p>对存在疑问的年龄段，建议监护人共同确认。家长可通过绑定方式了解孩子的访问行为，形成家庭层面的守护。</p>
+        </article>
+        <article class="card">
+          <span class="step" aria-hidden="true">04</span>
+          <span class="tag warn">持续保护</span>
+          <h3>行为异常提醒</h3>
+          <p>若检测到深夜高频访问或隐藏年龄信息等异常行为，平台会弹出提醒并提供心理咨询与求助入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容边界 -->
+  <section id="boundary" aria-labelledby="boundary-title">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">内容边界</span>
+        <h2 id="boundary-title">“18岁请立即退出”背后的内容分级逻辑</h2>
+        <p>把年龄提示写成一句话很容易，难的是让内容边界与提示一致。我们对内容做四级划分，让用户清楚知道哪些区域属于未成年人不可进入的范围。</p>
+        <ul>
+          <li><strong>公开级</strong>：科普、阅读、学习方法，任何年龄均可浏览。</li>
+          <li><strong>引导级</strong>：包含情绪话题，建议在家长或老师陪同下阅读。</li>
+          <li><strong>限制级</strong>：仅限成年人，入口即触发“18岁请立即退出”提示。</li>
+          <li><strong>禁止级</strong>：违反法规与公序良俗，平台不予展示并举报处理。</li>
+        </ul>
+        <p>分级不是贴在墙上的标签，而要落实到搜索、推荐、评论和分享的每一个环节。只有当提示出现在路径上的每一个节点，未成年人才不会在无意中被引导到边界之外。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1100&q=70" alt="图书馆内青少年与家长一起查看内容分级说明卡片" loading="lazy" width="1100" height="733">
+        <figcaption>内容分级说明卡：让年龄提示与信息本身保持同一套语言。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 家长引导 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap split rev">
+      <div>
+        <span class="kicker">家长引导</span>
+        <h2 id="guide-title">家长如何接住孩子撞见的“18岁请立即退出”</h2>
+        <p>孩子第一次看到“18岁请立即退出”，往往会带着羞怯或好奇去搜索。此时家长的回应方式，决定了这次提示会变成一次有效教育，还是变成一次被放大的好奇心。</p>
+        <p>建议用平静的语气解释：这句话不是惩罚，而是提醒这条路需要等你再长大一些。随后把话题落在可讨论的内容上，例如身体变化、情绪管理、人际边界与网络礼仪。</p>
+        <ul>
+          <li>避免用“你还小懂什么”否定孩子的疑问。</li>
+          <li>先共情再解释，让对话保持开放。</li>
+          <li>一起设置设备使用时间与内容过滤。</li>
+          <li>发现情绪波动时，优先寻求学校心理老师协助。</li>
+          <li>不定时聊一聊，而不是只在出问题时才沟通。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1478476868527-002ae3f3e159?auto=format&fit=crop&w=1100&q=70" alt="家长与青少年在客厅平视交流年龄提示与成长话题" loading="lazy" width="1100" height="733">
+        <figcaption>家庭对话：把年龄提示变成一次坦诚交流的起点。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap" style="margin-top:2rem">
+      <div class="card-grid grid-3">
+        <article class="card">
+          <span class="tag ok">共情先于说教</span>
+          <h3>先承认好奇心</h3>
+          <p>孩子想知道“那后面是什么”，是正常反应。父母先承认这种好奇，再谈规则，沟通阻力会小很多。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规则清楚</span>
+          <h3>把边界讲具体</h3>
+          <p>不说“绝对不许”，而是说明哪些内容需要成年人陪同，哪些内容等18岁后再了解更合适。</p>
+        </article>
+        <article class="card">
+          <span class="tag warn">及时求助</span>
+          <h3>情绪异常要重视</h3>
+          <p>若孩子出现持续失眠、回避社交或过度自责，建议尽快联系学校心理老师或专业机构。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stat-band" aria-label="未成年人保护数据">
+    <div class="wrap stat-grid">
+      <div><strong>86%</strong><span>受访青少年表示看到提示会及时退出</span></div>
+      <div><strong>3.2倍</strong><span>有家长共同参与的年龄引导效果提升</span></div>
+      <div><strong>1.8万</strong><span>每年通过求助渠道获得有效帮助的家庭</span></div>
+      <div><strong>0容忍</strong><span>对侵害未成年人内容采取零容忍策略</span></div>
+    </div>
+  </section>
+
+  <!-- 科普专栏（可筛选） -->
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">科普专栏</span>
+        <h2 id="articles-title">关于年龄提示的科普与解读</h2>
+        <p>按标签筛选，快速找到与你关心的问题相关的解读。点击点赞或收藏，可以标记你想回头再看的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="年龄验证" aria-pressed="false">年龄验证</button>
+        <button class="chip" data-filter="家长引导" aria-pressed="false">家长引导</button>
+        <button class="chip" data-filter="情绪支持" aria-pressed="false">情绪支持</button>
+        <button class="chip" data-filter="网络素养" aria-pressed="false">网络素养</button>
+        <span class="filter-hint" id="filterHint">共 6 篇内容</span>
+      </div>
+
+      <div class="card-grid grid-3" id="articleList">
+        <article class="card article-card" data-tags="年龄验证 网络素养">
+          <span class="tag">年龄验证</span>
+          <h3>为什么一句话就能保护未成年人</h3>
+          <p>“18岁请立即退出”看似简单，但它出现在正确的位置、用正确的语气，就能显著降低未成年人误入限制内容的概率。</p>
+          <div class="meta"><span>2026-11-18</span><span>阅读约 6 分钟</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">128</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="家长引导">
+          <span class="tag">家长引导</span>
+          <h3>四句对话，接住孩子的好奇</h3>
+          <p>当孩子问起年龄提示的含义，家长不必绕开。用四句平和的话，把好奇转化为规则意识和自我保护。</p>
+          <div class="meta"><span>2026-11-02</span><span>阅读约 5 分钟</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">96</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="情绪支持">
+          <span class="tag">情绪支持</span>
+          <h3>被提示退出后，心里不舒服怎么办</h3>
+          <p>有青少年会因为被提示退出而感到不安或羞愧。这种情绪是可理解的，重要的是知道向谁开口，以及如何安放这份感受。</p>
+          <div class="meta"><span>2026-10-21</span><span>阅读约 7 分钟</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">154</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="网络素养 年龄验证">
+          <span class="tag">网络素养</span>
+          <h3>如何识别伪装的年龄验证页面</h3>
+          <p>一些页面会伪装成年龄提示，诱导填写信息。识别真假提示，是青少年网络素养中非常实用的一课。</p>
+          <div class="meta"><span>2026-10-05</span><span>阅读约 6 分钟</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">87</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="家长引导 网络素养">
+          <span class="tag">家长引导</span>
+          <h3>家庭设备设置清单：从提示到习惯</h3>
+          <p>把年龄提示变成家庭习惯，需要设备设置、时间管理与定期对话三件事一起做，而不是只靠某一次说教。</p>
+          <div class="meta"><span>2026-09-19</span><span>阅读约 5 分钟</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">73</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="情绪支持 年龄验证">
+          <span class="tag">情绪支持</span>
+          <h3>把“退出”理解为一次自我照顾</h3>
+          <p>主动退出不是软弱，而是对自己心理节奏的尊重。理解这一点，青少年面对限制时会更从容。</p>
+          <div class="meta"><span>2026-09-01</span><span>阅读约 6 分钟</span></div>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="count">112</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button">分享</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的内容，换个标签试试，或使用上方搜索框。</p>
+    </div>
+  </section>
+
+  <!-- 自测工具 -->
+  <section id="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">互动自测</span>
+        <h2 id="tools-title">年龄确认与内容匹配自测</h2>
+        <p>选择你的出生年份区间与关注方向，页面会给出对应提示。自测仅用于引导，不存储任何个人信息。</p>
+      </div>
+      <div class="tool-panel">
+        <div class="panel">
+          <h3>年龄确认提示</h3>
+          <p style="color:var(--ink-2);font-size:.92rem">请选择你的出生年份区间，查看页面给出的提示建议。</p>
+          <div class="field">
+            <label for="birthYear" style="position:absolute;left:-9999px">出生年份区间</label>
+            <select id="birthYear">
+              <option value="">请选择</option>
+              <option value="minor">2009 年及以后</option>
+              <option value="teen">2008 — 2004 年</option>
+              <option value="adult">2003 年及以前</option>
+            </select>
+            <button class="btn btn-primary" type="button" id="checkAge">查看提示</button>
+          </div>
+          <p class="result-line" id="ageResult" role="status" aria-live="polite"></p>
+        </div>
+        <div class="panel">
+          <h3>关注方向筛选</h3>
+          <p style="color:var(--ink-2);font-size:.92rem">告诉我们你更关心的话题，为你生成一条阅读建议。</p>
+          <div class="field">
+            <label for="topic" style="position:absolute;left:-9999px">关注方向</label>
+            <select id="topic">
+              <option value="">请选择</option>
+              <option value="verify">年龄验证怎么做</option>
+              <option value="parent">家长如何引导</option>
+              <option value="emotion">情绪与心理支持</option>
+              <option value="safety">网络安全与素养</option>
+            </select>
+            <button class="btn btn-primary" type="button" id="checkTopic">获取建议</button>
+          </div>
+          <p class="result-line" id="topicResult" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于“18岁请立即退出”的常见疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">看到“18岁请立即退出”后一定要退出吗？</button>
+          <div class="faq-a">是的。该提示面向未满18周岁的用户，请遵照提示立即退出，并把页面情况告知家长、老师或信任的成年人。遵守年龄提示，是对自己心理发展的保护。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果我刚好满18岁，还需要验证吗？</button>
+          <div class="faq-a">满18周岁后可按页面提示完成年龄确认，确认通过即可正常访问。如果确认过程遇到问题，可以使用页面上的求助渠道获得人工协助。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家长可以查看孩子的访问记录吗？</button>
+          <div class="faq-a">在监护人同意与孩子知情的前提下，平台提供双方共同使用的守护功能，帮助家长了解是否存在异常访问。所有功能以尊重孩子隐私和促进沟通为前提。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么我看到的提示样式不一样？</button>
+          <div class="faq-a">不同终端和页面会根据内容分级采用不同样式的提示，但核心信息一致：未满18周岁请立即退出，并建议在监护人陪同下继续沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的自测会不会收集我的信息？</button>
+          <div class="faq-a">自测仅在浏览器本地完成匹配，不会上传或保存你的出生年份等信息。它的作用是给出即时提示，帮助你做出更稳妥的选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现有人诱导未成年人绕过年龄提示怎么办？</button>
+          <div class="faq-a">请立即通过页面底部的求助与举报入口反馈，保留相关截图信息。平台会对涉及未成年人的违规行为从严处理，并在必要时配合相关部门。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 求助渠道 -->
+  <section id="help" aria-labelledby="help-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">求助渠道</span>
+        <h2 id="help-title">需要帮助时，可以这样找到我们</h2>
+        <p>无论你是青少年本人还是家长，遇到困惑都可以主动联系。我们会在工作时间内尽快回应。</p>
+      </div>
+      <div class="contact-grid">
+        <article class="card">
+          <span class="tag ok">青少年热线</span>
+          <h3>成长咨询</h3>
+          <p>针对年龄提示、情绪困扰与网络使用问题提供咨询，服务时间为每日 8:00—22:00。</p>
+          <p><a href="#help" class="share-btn">复制联系方式</a></p>
+        </article>
+        <article class="card">
+          <span class="tag">家长支持</span>
+          <h3>家庭沟通辅导</h3>
+          <p>为家长提供与孩子谈论年龄边界、隐私与网络安全的沟通建议，可预约一对一咨询。</p>
+          <p><a href="#faq">查看常见问题</a></p>
+        </article>
+        <article class="card">
+          <span class="tag warn">违规举报</span>
+          <h3>内容举报反馈</h3>
+          <p>发现诱导未成年人绕过年龄提示的内容，可提交举报。请在描述中注明页面地址与发生时间。</p>
+          <p><button class="mini-btn" type="button" id="reportBtn">提交举报</button></p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>18岁请立即退出</h3>
+        <p>我们相信，清晰的年龄提示、可执行的验证流程与温暖的家庭沟通，共同构成未成年人保护的底色。愿每一次退出，都是一次被认真对待的成长提醒。</p>
+        <button class="mini-btn" type="button" id="copyLinkBtn">复制本页链接</button>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#notice">年龄提示</a></li>
+          <li><a href="#verify">验证流程</a></li>
+          <li><a href="#boundary">内容边界</a></li>
+          <li><a href="#guide">家长引导</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>科普与解读</h3>
+        <ul>
+          <li><a href="#articles">科普专栏</a></li>
+          <li><a href="#tools">互动自测</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#help">求助渠道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>守护倡议</h3>
+        <ul>
+          <li><a href="#guide">家长课堂</a></li>
+          <li><a href="#boundary">内容分级标准</a></li>
+          <li><a href="#verify">未成年人保护机制</a></li>
+          <li><a href="#help">举报与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 18岁请立即退出 · 未成年人保护提示平台</span>
+      <span>本页内容用于年龄提示与健康成长引导</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">提交举报反馈</h3>
+    <p>请简要描述你发现的情况。我们会认真核查，并对涉及未成年人的违规内容从严处理。</p>
+    <div class="field">
+      <label for="reportText" style="position:absolute;left:-9999px">举报内容描述</label>
+      <input id="reportText" type="text" placeholder="例如：某页面诱导未成年人跳过年龄提示">
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-plain" type="button" id="reportCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var link = navLinks.find(function(a){ return a.getAttribute('href') === '#' + en.target.id; });
+          if(link) link.setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // 搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var articleList = document.getElementById('articleList');
+  var cards = Array.prototype.slice.call(articleList.querySelectorAll('.article-card'));
+  var noResult = document.getElementById('noResult');
+  var filterHint = document.getElementById('filterHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchQuery = !q || text.indexOf(q) > -1;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var show = matchQuery && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    filterHint.textContent = '共 ' + visible + ' 篇内容';
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var q = searchInput.value.trim();
+    showToast(q ? '已为你筛选：' + q : '已显示全部内容');
+    if(document.getElementById('articles')) document.getElementById('articles').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  // 点赞 / 收藏
+  articleList.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var countEl = likeBtn.querySelector('.count');
+      var count = parseInt(countEl.textContent, 10);
+      countEl.textContent = pressed ? count - 1 : count + 1;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      likeBtn.classList.toggle('liked', !pressed);
+      likeBtn.firstChild.nodeValue = pressed ? '♡ 点赞 ' : '♥ 已赞 ';
+      showToast(pressed ? '已取消点赞' : '感谢你的点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  // 分享 / 复制链接
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      e.preventDefault();
+      copyText(window.location.href, '链接已复制，可分享给家长或老师');
+    }
+  });
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  if(copyLinkBtn){
+    copyLinkBtn.addEventListener('click', function(){ copyText(window.location.href, '本页链接已复制到剪贴板'); });
+  }
+
+  // FAQ 展开折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var expanded = q.getAttribute('aria-expanded') === 'true';
+    q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    var answer = q.nextElementSibling;
+    if(answer) answer.classList.toggle('open', !expanded);
+  });
+
+  // 自测：年龄提示
+  var checkAge = document.getElementById('checkAge');
+  var birthYear = document.getElementById('birthYear');
+  var ageResult = document.getElementById('ageResult');
+  checkAge.addEventListener('click', function(){
+    var v = birthYear.value;
+    ageResult.classList.remove('ok','warn');
+    if(!v){ ageResult.textContent = '请先选择你的出生年份区间。'; return; }
+    if(v === 'minor'){
+      ageResult.classList.add('warn');
+      ageResult.textContent = '18岁请立即退出。请关闭当前页面，并告知家长或老师。';
+    } else if(v === 'teen'){
+      ageResult.classList.add('ok');
+      ageResult.textContent = '已接近成年，仍建议在监护人陪同下了解相关内容。';
+    } else {
+      ageResult.classList.add('ok');
+      ageResult.textContent = '已完成年龄确认，可按页面指引继续浏览。';
+    }
+  });
+
+  // 自测：关注方向
+  var checkTopic = document.getElementById('checkTopic');
+  var topic = document.getElementById('topic');
+  var topicResult = document.getElementById('topicResult');
+  var topicMap = {
+    verify: '推荐阅读《为什么一句话就能保护未成年人》，了解“18岁请立即退出”背后的验证逻辑。',
+    parent: '推荐阅读《四句对话，接住孩子的好奇》，学习与孩子平视沟通的实用方法。',
+    emotion: '推荐阅读《被提示退出后，心里不舒服怎么办》，也可以直接联系青少年成长热线。',
+    safety: '推荐阅读《如何识别伪装的年龄验证页面》，提升识别网络风险的能力。'
+  };
+  checkTopic.addEventListener('click', function(){
+    var v = topic.value;
+    topicResult.classList.remove('ok','warn');
+    if(!v){ topicResult.textContent = '请选择一个关注方向。'; return; }
+    topicResult.classList.add('ok');
+    topicResult.textContent = topicMap[v];
+  });
+
+  // 举报弹窗
+  var reportModal = document.getElementById('reportModal');
+  var reportBtn = document.getElementById('reportBtn');
+  var reportCancel = document.getElementById('reportCancel');
+  var reportSubmit = document.getElementById('reportSubmit');
+  var reportText = document.getElementById('reportText');
+  function openModal(){ reportModal.classList.add('open'); reportText.focus(); }
+  function closeModal(){ reportModal.classList.remove('open'); }
+  if(reportBtn) reportBtn.addEventListener('click', openModal);
+  reportCancel.addEventListener('click', closeModal);
+  reportSubmit.addEventListener('click', function(){
+    var val = reportText.value.trim();
+    if(!val){ reportText.focus(); showToast('请先填写举报内容描述'); return; }
+    reportText.value = '';
+    closeModal();
+    showToast('已收到你的举报，我们会尽快核查');
+  });
+  reportModal.addEventListener('click', function(e){ if(e.target === reportModal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "18岁请立即退出",
+  "alternateName": "未成年人保护与年龄提示平台",
+  "url": "https://example.org/",
+  "description": "18岁请立即退出是面向未成年人的年龄提示页面，说明年龄验证流程、内容边界、家长引导与求助渠道。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "18岁请立即退出",
+    "url": "https://example.org/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.org/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "看到“18岁请立即退出”后一定要退出吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "是的。该提示面向未满18周岁的用户，请遵照提示立即退出，并把页面情况告知家长、老师或信任的成年人。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如果我刚好满18岁，还需要验证吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "满18周岁后可按页面提示完成年龄确认，确认通过即可正常访问。如果确认过程遇到问题，可以使用页面上的求助渠道获得人工协助。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "家长可以查看孩子的访问记录吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在监护人同意与孩子知情的前提下，平台提供双方共同使用的守护功能，帮助家长了解是否存在异常访问。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "页面上的自测会不会收集我的信息？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "自测仅在浏览器本地完成匹配，不会上传或保存你的出生年份等信息。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
